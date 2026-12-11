@@ -1,0 +1,11 @@
+# Raw and intermediate data (not shared)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
